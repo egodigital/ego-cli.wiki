@@ -54,7 +54,7 @@ exports.request = async function(req, res) {
 
 ## Routes
 
-If you would like to implement an `/foo/bar` endpoint, you have to create on of the following files
+If you would like to implement an `/foo/bar` endpoint e.g., you have to create one of the following files
 
 * `/foo/bar.js`
 * or `/foo/bar/index.js`
