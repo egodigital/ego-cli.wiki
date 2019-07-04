@@ -1,2 +1,2 @@
 * [Home](Home)
-  * [Apps](Apps)
+  * [APIs](APIs)
