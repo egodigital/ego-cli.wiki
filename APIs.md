@@ -77,4 +77,4 @@ You can do the same thing with a `_shutdown.js` file.
 
 ## SSL
 
-Use `ssl-new` to generate a new, self-signed certificate.
+Use `ssl-new` command to generate a new, self-signed certificate.
