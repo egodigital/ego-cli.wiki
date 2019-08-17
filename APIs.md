@@ -59,7 +59,7 @@ If you would like to implement an `/foo/bar` endpoint e.g., you have to create o
 * `/foo/bar.js`
 * or `/foo/bar/index.js`
 
-Files with leading `_` will be ignored, if you want to use them for endpoints.
+Files with leading `_` will be ignored.
 
 ### Bootstrap and shutdown scripts
 
@@ -73,7 +73,7 @@ exports.execute = async (context, apiRouter, app) => {
 };
 ```
 
-You can do the same thing with a `_shutdown.js` file.
+You can do a similar thing with a `_shutdown.js` file.
 
 ## SSL
 
